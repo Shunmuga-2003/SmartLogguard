@@ -1,4 +1,4 @@
-# 🛡️ SmartLogGuard — Real-time Log Anomaly Detection Platform
+ SmartLogGuard — Real-time Log Anomaly Detection Platform
 
 > A production-inspired log monitoring platform that ingests application logs via Apache Kafka, detects anomalies using Machine Learning (Isolation Forest), and delivers real-time alerts to engineers through a live WebSocket dashboard — before users even notice a problem.
 
@@ -20,7 +20,7 @@ Traditional log monitoring systems are **reactive** — engineers find out about
 
 ---
 
-## 🏗️ System Architecture
+ System Architecture
 
 ```
 Log Simulator (Python)
@@ -50,7 +50,7 @@ Spring Boot (LogConsumer)
 
 ---
 
-## 🧰 Tech Stack
+ Tech Stack
 
 ### Backend — Spring Boot (Java)
 | Technology | Purpose |
@@ -279,7 +279,7 @@ http://localhost:5173
 
 ---
 
-## 🌐 API Endpoints
+ API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -321,7 +321,7 @@ http://localhost:5173
 > Built SmartLogGuard, a real-time log anomaly detection platform inspired by Zoho Log360. Ingests application logs via Apache Kafka, scores them using an Isolation Forest ML model (Python FastAPI), and pushes live alerts to a React dashboard via WebSocket/STOMP. Full stack: Spring Boot + Kafka + Python ML + WebSocket + React + MySQL + Redis + Docker.
 
 ---
- Author
+By
 
 **Shunmuga** — ECE 2025 Graduate  
 GitHub: [@Shunmuga-2003](https://github.com/Shunmuga-2003)
