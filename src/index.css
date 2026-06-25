@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Roboto', sans-serif;
+}
+
+.font-mono {
+  font-family: 'Roboto Mono', monospace;
+}
+
+body {
+  background-color: #0F1117;
+  color: #F1F5F9;
+}
+
+/* Live dot blink animation */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.blink {
+  animation: blink 1s infinite;
+}
+
+/* Alert flash animation */
+@keyframes flashRed {
+  0% { background-color: #1A1D27; }
+  50% { background-color: #7f1d1d; }
+  100% { background-color: #1A1D27; }
+}
+.flash-alert {
+  animation: flashRed 0.8s ease-in-out;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #1A1D27;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 2px;
+}
